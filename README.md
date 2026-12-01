@@ -13,7 +13,7 @@ European history project on the Commercial Revolution!
 </p>
 <p>Development Log: 
 <ul>
-  <li>Research (35%)</li>
-  <li>Visuals (15%)</li>
+  <li>Research (45%)</li>
+  <li>Visuals (18%)</li>
 </ul>
 </p>
