@@ -17,7 +17,7 @@ European history project on the Commercial Revolution, which can be accessed <a 
 </p>
 <p>Development Log: 
 <ul>
-  <li>Research (90%)</li>
-  <li>Visuals (30%)</li>
+  <li>Research (95%)</li>
+  <li>Visuals (40%)</li>
 </ul>
 </p>
