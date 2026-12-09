@@ -2,7 +2,7 @@
 European history project on the Commercial Revolution, which can be accessed <a href="https://kenny-adesina.github.io/commercial-revolution/">here</a>.
 
 
-* Will be completed December 9th
+* Completed December 9th
 
 <hr>
 
@@ -17,7 +17,8 @@ European history project on the Commercial Revolution, which can be accessed <a 
 </p>
 <p>Development Log: 
 <ul>
-  <li>Research (95%)</li>
-  <li>Visuals (40%)</li>
+  <li>Research (100%)</li>
+  <li>Visuals (100%)</li>
+  <li>QoL will be added as needed</li>
 </ul>
 </p>
